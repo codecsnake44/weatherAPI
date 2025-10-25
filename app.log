@@ -1,0 +1,74 @@
+2025-10-25 08:36:14,095 | INFO | weatherAPI | processing weather request for city: Tokyo
+2025-10-25 08:36:15,253 | INFO | weatherAPI | fetching weather data from 3rd party API...
+2025-10-25 08:36:15,253 | INFO | weatherAPI | {'city name': 'Tokyo', 'temprature': 13.22, 'description': 'broken clouds'}
+2025-10-25 08:41:25,656 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-25 08:41:25,656 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2025-10-25 08:41:25,656 | INFO | werkzeug |  * Restarting with stat
+2025-10-25 08:42:22,885 | INFO | werkzeug |  * Restarting with stat
+2025-10-25 08:44:08,536 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-25 08:44:08,536 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2025-10-25 08:44:08,536 | INFO | werkzeug |  * Restarting with stat
+2025-10-25 08:44:37,921 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-25 08:44:37,921 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2025-10-25 08:44:37,922 | INFO | werkzeug |  * Restarting with stat
+2025-10-25 08:45:40,147 | INFO | werkzeug |  * Restarting with stat
+2025-10-25 08:48:40,779 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-25 08:48:40,779 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2025-10-25 08:48:40,779 | INFO | werkzeug |  * Restarting with stat
+2025-10-25 08:48:50,952 | INFO | werkzeug |  * Restarting with stat
+2025-10-25 08:52:02,730 | INFO | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-10-25 08:52:02,730 | INFO | werkzeug | [33mPress CTRL+C to quit[0m
+2025-10-25 08:52:02,730 | INFO | werkzeug |  * Restarting with stat
+2025-10-25 08:52:02,848 | WARNING | werkzeug |  * Debugger is active!
+2025-10-25 08:52:02,850 | INFO | werkzeug |  * Debugger PIN: 423-035-039
+2025-10-25 08:52:06,305 | INFO | weatherAPI | processing weather request for city: Lahore
+2025-10-25 08:52:06,306 | DEBUG | urllib3.connectionpool | Starting new HTTPS connection (1): api.openweathermap.org:443
+2025-10-25 08:52:07,481 | DEBUG | urllib3.connectionpool | https://api.openweathermap.org:443 "GET /data/2.5/weather?q=Lahore&appid=aea244b66f5da92ca57e821638d8e1c1&units=metric HTTP/1.1" 200 493
+2025-10-25 08:52:07,481 | INFO | weatherAPI | fetching weather data from 3rd party API...
+2025-10-25 08:52:07,481 | INFO | weatherAPI | {'city name': 'Lahore', 'temprature': 22.99, 'description': 'smoke'}
+2025-10-25 08:52:07,482 | INFO | werkzeug | 127.0.0.1 - - [25/Oct/2025 08:52:07] "GET /api/weather?city=Lahore HTTP/1.1" 200 -
+2025-10-25 08:52:18,976 | INFO | weatherAPI | processing weather request for city: Tokyo
+2025-10-25 08:52:18,979 | DEBUG | urllib3.connectionpool | Starting new HTTPS connection (1): api.openweathermap.org:443
+2025-10-25 08:52:20,179 | DEBUG | urllib3.connectionpool | https://api.openweathermap.org:443 "GET /data/2.5/weather?q=Tokyo&appid=aea244b66f5da92ca57e821638d8e1c1&units=metric HTTP/1.1" 200 506
+2025-10-25 08:52:20,179 | INFO | weatherAPI | fetching weather data from 3rd party API...
+2025-10-25 08:52:20,179 | INFO | weatherAPI | {'city name': 'Tokyo', 'temprature': 13.14, 'description': 'broken clouds'}
+2025-10-25 08:52:20,180 | INFO | werkzeug | 127.0.0.1 - - [25/Oct/2025 08:52:20] "GET /api/weather?city=Tokyo HTTP/1.1" 200 -
+2025-10-25 08:53:41,980 | INFO | werkzeug |  * Detected change in '/home/codecsnake44/coding/flask/weatherAPI/utils.py', reloading
+2025-10-25 08:53:42,004 | INFO | werkzeug |  * Restarting with stat
+2025-10-25 08:53:42,131 | WARNING | werkzeug |  * Debugger is active!
+2025-10-25 08:53:42,132 | INFO | werkzeug |  * Debugger PIN: 423-035-039
+2025-10-25 08:53:46,776 | INFO | weatherAPI | processing weather request for city: Tokyo
+2025-10-25 08:53:46,780 | DEBUG | urllib3.connectionpool | Starting new HTTPS connection (1): api.openweathermap.org:443
+2025-10-25 08:53:47,834 | DEBUG | urllib3.connectionpool | https://api.openweathermap.org:443 "GET /data/2.5/weather?q=Tokyo&appid=aea244b66f5da92ca57e821638d8e1c1&units=metric HTTP/1.1" 200 506
+2025-10-25 08:53:47,835 | INFO | weatherAPI | fetching weather data from 3rd party API...
+2025-10-25 08:53:47,835 | INFO | weatherAPI | {'city name': 'Tokyo', 'temprature': 13.14, 'description': 'broken clouds'}
+2025-10-25 08:53:47,835 | INFO | werkzeug | 127.0.0.1 - - [25/Oct/2025 08:53:47] "GET /api/weather?city=Tokyo HTTP/1.1" 200 -
+2025-10-25 08:53:59,216 | INFO | weatherAPI | processing weather request for city: Budapest
+2025-10-25 08:53:59,218 | DEBUG | urllib3.connectionpool | Starting new HTTPS connection (1): api.openweathermap.org:443
+2025-10-25 08:54:00,430 | DEBUG | urllib3.connectionpool | https://api.openweathermap.org:443 "GET /data/2.5/weather?q=Budapest&appid=aea244b66f5da92ca57e821638d8e1c1&units=metric HTTP/1.1" 200 509
+2025-10-25 08:54:00,430 | INFO | weatherAPI | fetching weather data from 3rd party API...
+2025-10-25 08:54:00,430 | INFO | weatherAPI | {'city name': 'Budapest', 'temprature': 5.31, 'description': 'clear sky'}
+2025-10-25 08:54:00,431 | INFO | werkzeug | 127.0.0.1 - - [25/Oct/2025 08:54:00] "GET /api/weather?city=Budapest HTTP/1.1" 200 -
+2025-10-25 08:54:07,732 | INFO | weatherAPI | processing weather request for city: Oslo
+2025-10-25 08:54:07,733 | DEBUG | urllib3.connectionpool | Starting new HTTPS connection (1): api.openweathermap.org:443
+2025-10-25 08:54:08,826 | DEBUG | urllib3.connectionpool | https://api.openweathermap.org:443 "GET /data/2.5/weather?q=Oslo&appid=aea244b66f5da92ca57e821638d8e1c1&units=metric HTTP/1.1" 200 511
+2025-10-25 08:54:08,827 | INFO | weatherAPI | fetching weather data from 3rd party API...
+2025-10-25 08:54:08,827 | INFO | weatherAPI | {'city name': 'Oslo', 'temprature': 9.58, 'description': 'overcast clouds'}
+2025-10-25 08:54:08,827 | INFO | werkzeug | 127.0.0.1 - - [25/Oct/2025 08:54:08] "GET /api/weather?city=Oslo HTTP/1.1" 200 -
+2025-10-25 08:54:18,560 | INFO | weatherAPI | processing weather request for city: Gilgit
+2025-10-25 08:54:18,561 | DEBUG | urllib3.connectionpool | Starting new HTTPS connection (1): api.openweathermap.org:443
+2025-10-25 08:54:19,784 | DEBUG | urllib3.connectionpool | https://api.openweathermap.org:443 "GET /data/2.5/weather?q=Gilgit&appid=aea244b66f5da92ca57e821638d8e1c1&units=metric HTTP/1.1" 200 491
+2025-10-25 08:54:19,784 | INFO | weatherAPI | fetching weather data from 3rd party API...
+2025-10-25 08:54:19,784 | INFO | weatherAPI | {'city name': 'Gilgit', 'temprature': 12.63, 'description': 'clear sky'}
+2025-10-25 08:54:19,785 | INFO | werkzeug | 127.0.0.1 - - [25/Oct/2025 08:54:19] "GET /api/weather?city=Gilgit HTTP/1.1" 200 -
+2025-10-25 08:54:41,079 | INFO | weatherAPI | processing weather request for city: Istanbul
+2025-10-25 08:54:41,080 | DEBUG | urllib3.connectionpool | Starting new HTTPS connection (1): api.openweathermap.org:443
+2025-10-25 08:54:42,108 | DEBUG | urllib3.connectionpool | https://api.openweathermap.org:443 "GET /data/2.5/weather?q=Istanbul&appid=aea244b66f5da92ca57e821638d8e1c1&units=metric HTTP/1.1" 200 539
+2025-10-25 08:54:42,108 | INFO | weatherAPI | fetching weather data from 3rd party API...
+2025-10-25 08:54:42,108 | INFO | weatherAPI | {'city name': 'Istanbul', 'temprature': 13.42, 'description': 'light intensity shower rain'}
+2025-10-25 08:54:42,109 | INFO | werkzeug | 127.0.0.1 - - [25/Oct/2025 08:54:42] "GET /api/weather?city=Istanbul HTTP/1.1" 200 -
